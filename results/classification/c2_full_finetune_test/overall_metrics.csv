@@ -1,0 +1,2 @@
+model,test_samples,checkpoint_epoch,threshold,macro_f1,micro_f1,macro_precision,macro_sensitivity,macro_specificity,macro_auroc,macro_auprc
+C2_full_finetune,4385,9,0.5,0.7207976163768448,0.7431952662721893,0.7074659173616402,0.7460611617606842,0.9284221890318689,0.9214066588443725,0.8057525769277418

@@ -1,0 +1,11 @@
+model,class,TN,FP,FN,TP
+C1_Frozen,epidural,4285,1,99,0
+C1_Frozen,subdural,2910,267,894,314
+C1_Frozen,subarachnoid,2945,279,983,178
+C1_Frozen,intraparenchymal,2748,421,771,445
+C1_Frozen,intraventricular,3002,401,449,533
+C2_Finetuned,epidural,4211,75,24,75
+C2_Finetuned,subdural,2886,291,314,894
+C2_Finetuned,subarachnoid,2780,444,387,774
+C2_Finetuned,intraparenchymal,2993,176,316,900
+C2_Finetuned,intraventricular,3214,189,171,811
