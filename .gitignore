@@ -72,3 +72,12 @@ preprocessing/classification/tbihemoct_labels.csv
 **/__pycache__/
 /0.01
 *.npy
+
+# Generated dataset case listing
+/15
+
+# Large generated segmentation probability files
+results/segmentation/nnunet_fold0_probabilities/
+
+# Generated dataset case listing
+/15
