@@ -1,0 +1,6 @@
+class_id,class_name,cases,dice_mean,iou_mean,sensitivity_mean,precision_mean,hd95_mm_mean,tp_voxels,fp_voxels,fn_voxels
+1,epidural,27,0.0,0.0,0.0,nan,nan,0,0,66874
+2,intraparenchymal,27,0.0,0.0,0.0,nan,nan,0,0,182741
+3,intraventricular,27,0.0,0.0,0.0,nan,nan,0,0,87828
+4,subarachnoid,27,0.0,0.0,0.0,nan,nan,0,0,130946
+5,subdural,27,0.0,0.0,0.0,nan,nan,0,0,203069
